@@ -8,3 +8,8 @@ The Physical Layer receives frames from the Data Link Layer (Layer 2) as a seque
 - Electrical Signals (Copper cables).
 - Light Pulses (Fiber-Optic cable).
 - Radio Waves (Wireless).
+
+[More]()
+
+## Layer 2: Data Link Layer
+The Data Link layer encapsulates Network (Layer 3) packets with the Layer 2 header (which includes source and destination MAC address) as creating frames; then covert those frames into bits preparing them for the Physical Layer. 
